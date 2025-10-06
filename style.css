@@ -9,6 +9,7 @@ body{
   font-family: sans-serif;
   color: #a0a0a0;
   line-height: 1.6;
+  scroll-behavior: smooth;
 }
 
 .main-container{
@@ -325,20 +326,47 @@ nav a{
     }
 }
 
-@media screen and (max-width:750px) {
-    .project-container{
-        grid-template-columns: 1fr;
-    }
+@media screen and (max-width: 750px) {
+  .main-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
 
-    #navigation nav {
-        /* Adjust nav for smaller screens */
-        justify-content: center;
-        flex-wrap: wrap;
-    }
+  .sidebar {
+    position: static;
+    height: auto;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    display: block;
+    text-align: center;
+  }
 
-    .sidebar{
-        display: flex;
-        justify-content: center;
-        gap: 40px;
-    }
+  .profile img {
+    height: 100px;
+    width: 100px;
+  }
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .project-container {
+    grid-template-columns: 1fr;
+  }
+
+  .project img {
+    height: 160px;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  body {
+    font-size: 0.9rem;
+  }
 }
